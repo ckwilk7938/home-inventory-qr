@@ -1,0 +1,1 @@
+ALTER TABLE `locations` ADD `location_number` integer;

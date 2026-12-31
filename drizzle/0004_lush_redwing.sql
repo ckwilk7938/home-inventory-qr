@@ -1,0 +1,1 @@
+ALTER TABLE `locations` ADD `photo_key` text;
